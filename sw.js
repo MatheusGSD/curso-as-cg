@@ -1,8 +1,8 @@
 /* Guarda o curso no aparelho para funcionar sem internet.
-   Gerado pelo build.py: curso-as-cg-20261208-6e01c156-2ecfbe81 e ["./", "manifest.webmanifest", "icone-180.png", "icone-192.png", "icone-512.png"] são trocados a cada versão,
+   Gerado pelo build.py: curso-as-cg-20261209-e913f1a4-faedd525 e ["./", "manifest.webmanifest", "icone-180.png", "icone-192.png", "icone-512.png"] são trocados a cada versão,
    então qualquer mudança no curso muda este arquivo e o navegador baixa a versão nova. */
 'use strict';
-var CACHE = 'curso-as-cg-20261208-6e01c156-2ecfbe81';
+var CACHE = 'curso-as-cg-20261209-e913f1a4-faedd525';
 var PREFIXO = 'curso-as-cg-';
 var ARQUIVOS = ["./", "manifest.webmanifest", "icone-180.png", "icone-192.png", "icone-512.png"];
 // Voz dos quadros: nomes são o hash da fala, então o mesmo arquivo serve a todas as versões.
